@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <title>Empower Young Minds | Innovative Educational Platform</title>
+</head>
+<body> 
+    <nav class="nav">
+      <div class="nav__logo">
+        <img src="images/logo.png" alt="Logo" />
+      </div>
+      <div class="nav__links">
+        <a href="#home" class="nav__link">Home</a>
+        <a href="#about" class="nav__link">About Us</a>
+        <a href="#contact" class="nav__link">Contact Us</a>
+        <a href="#blog" class="nav__link">Blog</a>
+      </div>
+    </nav>
+    <!-- 1. Selectors & Basic Properties - Hero Section -->
+    <header class = "hero">
+        <h1 class="hero__title">EMPOWER YOUNG MINDS</h1>
+        <p class="hero__description">
+            Unlock your child's full potential with our
+            <span id="hero__highlight">innovative</span>
+            and personalized educational platform.
+        </p>
+    </header>
+    <!-- 2. Fonts - Features Section -->
+    <section class="feature">
+        <div class="feature__container">
+            <div class="feature__item">
+                <h2 class="feature__title feature__title--selected">   
+                     Empower Student Learning
+                </h2>
+                <p class="feature__description">
+                    Our platform boosts student engagement through interactive tools
+                    and real-time feedback. We support diverse learning styles with
+                    technology that adapts to every student's pace.
+                </p>
+            </div>
+            <div class="feature__item">
+                <h2 class="feature__title ">   
+                    Streamlined Communication Tools
+                </h2>
+                <p class="feature__description">
+                    Keep parents and students informed with real-time updates and
+                    messaging. Build a stronger educational community through open
+                    communication and shared progress tracking.
+                </p>
+            </div>
+            <div class="feature__item">
+                <h2 class="feature__title ">   
+                    Customizable Learning Experience
+                </h2>
+                <p class="feature__description">
+                    Design custom learning paths that match each student's goals and
+                    abilities. Our flexible tools give educators full control over
+                    curriculum planning and content delivery.
+                </p>
+            </div>
+        </div>
+        <div class="feature__image-container">
+            <img class="feature__image" src="images/features.jpg" alt="Features Im">
+        </div>
+    </section>
+
+    <!-- 3. Colors - Call to Action Section -->
+    <section class="cta">
+        <h3 class="cta__title">Ready to Transform Your School's Learning Experience?</h3>
+        <p class="cta__description">
+            Join thousands of educators and parents who trust our platform to
+            deliver quality education. Get in touch today and discover how we
+            can help your students achieve their highest potential — together.
+        </p>
+        <button class ="cta__button cta__button--primary">Contact Us Today</button>
+    </section>
+
+    <!-- 4. Box Model - Video Section -->
+    <section class="video">
+        <h3 class="video__title">See How We're Shaping the Future of Learning</h3>
+        <p class="video__description">
+            Watch our platform in action and discover how students, teachers,
+            and parents work together to create an inspiring learning journey.
+        </p>
+        <div class="video__controls">
+            <button class="video__button video__button--primary">
+                <i class="fas fa-book"></i> Learn More
+            </button>
+            <button class="video__button video__button--secondary">
+                <i class="fas fa-play-circle"></i> Watch Video
+            </button>
+        </div>
+        <div class="video__container"></div>
+    </section>
+
+    <!-- 5. Flex - Programs Section -->
+    <section class="programs">
+       <h2>
+            Explore Our State of the Art Facilities and Enriching Learning
+            Experience
+       </h2>
+       <div class="programs__cards">
+            <div class="programs__card">
+                <img class="programs__card-img" src="images/program1.jpg" alt="Students engaging in extracurricular activities">
+                <h3>
+                    Engaging Extracurricular Activities for Holistic Student Development
+                </h3>
+                <p>
+                    From sports to arts and clubs, we offer a wide range of activities
+                    that develop leadership, creativity, and teamwork skills.
+                </p>
+                <button class="programs__button">Learn More</button>
+            </div>
+            <div class="programs__card">
+                <img class="programs__card-img" src="images/program2.jpg" alt="Students studying diverse academic programs">
+                <h3>
+                  Diverse Academic Programs Tailored to Student Interests and Goals
+                </h3>
+                <p>
+                    Choose from STEM, humanities, arts, and more — each program
+                    designed to challenge and inspire every type of learner.
+                </p>
+                <button class="programs__button">Learn More</button>
+            </div>
+            <div class="programs__card">
+                <img class="programs__card-img" src="images/program3.jpg" alt="Dedicated teachers supporting students in the classroom">
+                <h3>Dedicated Staff Committed to Student Success and Growth</h3>
+                <p>
+                  Our passionate educators bring years of experience and a genuine
+                  commitment to helping every student reach their full potential.
+                </p>
+                <button class="programs__button">Learn More</button>
+            </div>
+       </div>
+    </section>
+    <!-- 6. HTML Elements & Images - Form Section -->
+    <section class="element">
+        <div class="element__left">
+            <img
+                class="element__image"
+                src="images/formimage.jpg"
+                alt="Form Image"
+            />
+            <div class="element__placeholder"></div>
+        </div>
+        <div class="element__right">
+            <h2>Start Your Learning Journey Today!</h2>
+            <p class="element__subtitle">
+                Sign up now to get personalized course recommendations and
+                stay updated with our latest programs and resources.
+            </p>
+            <form class="element__form">
+                <h3>Your Interests</h3>
+                <ul class="element__list">
+                    <li class="element__list-item">Web Development</li>
+                    <li class="element__list-item">UI UX Design</li>
+                    <li class="element__list-item">Digital Marketing</li>
+                </ul>
+
+                <div class="element__form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" placeholder="Enter username">
+                </div>
+                <div class="element__form-group">
+                    <label for="course">Select Course</label>
+                    <select name="" id="course">
+                        <option value="">Choose a course...</option>
+                        <option value="html">HTML & CSS</option>
+                        <option value="js">Javascript</option>
+                        <option value="react">React</option>
+                    </select>
+                </div>
+                <button type = "submit" class="element__button">Submit Form</button>
+            </form>
+        </div>
+    </section>
+      <!-- 9. Exercise - Navigation and Footer -->
+    <footer class="footer">
+      <div class="footer__content">
+        <div class="footer__logo">
+          <img src="images/logo.png" alt="Logo" />
+          <p>
+            Empowering the next generation of learners with tools that
+            make quality education accessible to everyone, everywhere.
+          </p>
+          <button class="footer__button">Learn More</button>
+        </div>
+        <div class="footer__links">
+          <div class="footer__column">
+            <h4>Quick Links</h4>
+            <a href="#">About Us</a>
+            <a href="#">Features</a>
+            <a href="#">Programs</a>
+            <a href="#">Blog</a>
+          </div>
+          <div class="footer__column">
+            <h4>Resources</h4>
+            <a href="#">Help Center</a>
+            <a href="#">Terms of Use</a>
+            <a href="#">Privacy Policy</a>
+          </div>
+          <div class="footer__column">
+            <h4>Connect with us</h4>
+            <div class="footer__social">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2024 All rights reserved.</p>
+      </div>
+    </footer>
+</body>
+</html>
